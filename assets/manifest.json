@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T16:54:33.776452+00:00",
+  "generated_at": "2026-12-04T06:47:00.327210+00:00",
   "demo_case": "p-t-ii-contracting-corp-20261016-180132",
   "has_protected": true,
   "cases": [
@@ -302,6 +302,7 @@
       "COMPANY",
       "CORP",
       "CORPORATION",
+      "DPC",
       "INC",
       "INCORPORATED",
       "LIMITED",

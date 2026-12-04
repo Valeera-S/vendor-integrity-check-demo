@@ -4,6 +4,6 @@
   "hash": "SHA-256",
   "cipher": "AES-256-GCM",
   "iterations": 600000,
-  "salt": "BT978yAVxyOigLnzijOxNw==",
-  "check": "7OVMqeNIvlOMOk6G9kQuCGKV8l8coiNA+TvXP460M9q1yQ27ABDbK25nNsRRHA=="
+  "salt": "+65YWI0UI+/gD6zf2RuJ7g==",
+  "check": "Uf6e1jqsFIZFpxh5/nL5BTBd1WQPAgUoFC329E7r+SB9mlnqizY9OifZvJjwyA=="
 }
