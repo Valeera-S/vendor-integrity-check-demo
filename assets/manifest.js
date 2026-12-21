@@ -1,5 +1,5 @@
 window.VIC_MANIFEST = {
-  "generated_at": "2026-12-21T02:42:54.342631+00:00",
+  "generated_at": "2026-12-21T05:27:12.866552+00:00",
   "demo_case": "p-t-ii-contracting-corp-20261016-180132",
   "has_protected": true,
   "cases": [
